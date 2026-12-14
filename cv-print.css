@@ -1,0 +1,391 @@
+:root {
+  --ink: #111111;
+  --ink-secondary: #3a3a40;
+  --muted: #6b6b73;
+  --accent: #1b4dff;
+  --surface: #f5f5f7;
+  --border: #e2e2e6;
+  --bg: #efeff2;
+  --paper: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.44;
+  -webkit-font-smoothing: antialiased;
+}
+
+.toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--ink);
+  color: #ffffff;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.toolbar-left,
+.toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.toolbar a,
+.toolbar button {
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 7px 14px;
+  border-radius: 0;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: transparent;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.toolbar a:hover,
+.toolbar button:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #ffffff;
+}
+
+.toolbar a:focus-visible,
+.toolbar button:focus-visible {
+  outline: 2px solid #93b4ff;
+  outline-offset: 2px;
+}
+
+.toolbar .btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.toolbar .btn-primary:hover {
+  background: #1239cc;
+}
+
+.page {
+  width: 210mm;
+  min-height: 297mm;
+  margin: 24px auto 44px;
+  background: var(--paper);
+  padding: 14mm 16mm;
+  box-shadow: 0 12px 40px rgba(17, 17, 17, 0.06);
+}
+
+/* Header with Photo */
+header.cv-header {
+  display: grid;
+  grid-template-columns: 78px 1fr;
+  gap: 16px;
+  align-items: center;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+}
+
+header.cv-header-nophoto {
+  grid-template-columns: 1fr;
+}
+
+.cv-photo-wrap {
+  width: 78px;
+  height: 78px;
+  overflow: hidden;
+  border: 1px solid var(--ink);
+  background: var(--surface);
+}
+
+.cv-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% 18%;
+  transform: scale(1.26);
+  transform-origin: 64% 30%;
+  display: block;
+}
+
+.cv-name {
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 29px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  line-height: 1.05;
+}
+
+.cv-headline {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--accent);
+  margin-top: 3px;
+}
+
+.cv-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px 10px;
+  margin-top: 6px;
+  font-size: 10.8px;
+  color: var(--ink-secondary);
+}
+
+.cv-contact a {
+  color: var(--ink-secondary);
+  text-decoration: none;
+}
+
+.cv-contact a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.cv-contact .sep {
+  color: var(--border);
+}
+
+section.cv-section {
+  margin-bottom: 15px;
+}
+
+section.cv-section:last-child {
+  margin-bottom: 0;
+}
+
+h2.section-title {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  color: var(--accent);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 3px;
+  margin-bottom: 9px;
+  break-after: avoid;
+}
+
+.summary {
+  font-size: 11.8px;
+  color: var(--ink-secondary);
+  line-height: 1.5;
+}
+
+.summary strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Clear Company Blocks */
+.company-block {
+  margin-bottom: 14px;
+}
+
+.company-block:last-child {
+  margin-bottom: 0;
+}
+
+.company-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  background: var(--surface);
+  border-left: 3px solid var(--ink);
+  padding: 6px 10px;
+  margin-bottom: 10px;
+  break-after: avoid;
+}
+
+.company-name {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+.company-meta {
+  font-size: 10.8px;
+  font-weight: 500;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+/* Clear Role Separation with Left Progression Rail */
+.roles-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-left: 4px;
+}
+
+.role-block {
+  padding-left: 12px;
+  border-left: 2px solid var(--border);
+  break-inside: avoid;
+}
+
+.role-block.role-primary {
+  border-left-color: var(--accent);
+}
+
+.role-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+
+.role-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.role-dates {
+  font-size: 10.8px;
+  font-weight: 500;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.role-primary .role-dates {
+  color: var(--accent);
+}
+
+ul.bullets {
+  padding-left: 14px;
+  font-size: 11.5px;
+  color: var(--ink-secondary);
+}
+
+ul.bullets li {
+  margin-bottom: 4px;
+  line-height: 1.44;
+}
+
+ul.bullets li:last-child {
+  margin-bottom: 0;
+}
+
+ul.bullets li strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 11.5px;
+  color: var(--ink-secondary);
+  line-height: 1.44;
+}
+
+.skills-list strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.edu-item {
+  margin-bottom: 5px;
+  font-size: 11.5px;
+  color: var(--ink-secondary);
+  break-inside: avoid;
+}
+
+.edu-item:last-child {
+  margin-bottom: 0;
+}
+
+.edu-title {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.lang-inline {
+  font-size: 11.5px;
+  color: var(--ink-secondary);
+}
+
+.lang-inline strong {
+  color: var(--ink);
+}
+
+@media screen and (max-width: 820px) {
+  .page {
+    width: auto;
+    min-height: auto;
+    margin: 12px;
+    padding: 18px;
+  }
+
+  header.cv-header {
+    grid-template-columns: 64px 1fr;
+    gap: 14px;
+  }
+
+  header.cv-header-nophoto {
+    grid-template-columns: 1fr;
+  }
+
+  .cv-photo-wrap {
+    width: 64px;
+    height: 64px;
+  }
+
+  .company-header,
+  .role-header {
+    flex-direction: column;
+    gap: 2px;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm 14mm;
+  }
+
+  body {
+    background: #fff;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .toolbar {
+    display: none !important;
+  }
+
+  .page {
+    width: 100%;
+    min-height: auto;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+}
