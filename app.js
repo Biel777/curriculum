@@ -1,7 +1,7 @@
 const CONTENT = {
   en: {
     metaTitle: "Gabriel Braga — Product Manager | Health Tech & Applied AI",
-    metaDesc: "Gabriel Braga — Product Manager with 11 years at Funcional Health Tech, 8 years leading the Transfer Order B2B pharma platform, SAP integrations (Sanofi, Medley, Opella), Brazil Tax Reform 2027 readiness, and AI Sales Copilot.",
+    metaDesc: "Gabriel Braga — Product Manager with 11 years at Funcional Health Tech, 8 years leading the Transfer Order B2B pharma platform, SAP integrations with 3 major pharmaceutical companies, Brazil Tax Reform 2027 readiness, and AI Sales Copilot.",
     a11y: {
       skipLink: "Skip to content",
       brandLabel: "Gabriel Braga Home",
@@ -26,7 +26,7 @@ const CONTENT = {
       statement: "Product Manager with <em>eleven years in health tech</em>. Eight years leading the Transfer Order B2B pharma platform, enterprise SAP integrations, and a recent AI Sales Copilot.",
       lead: "At <strong>Funcional Health Tech</strong>, I owned the Transfer Order B2B platform connecting retail pharmacies, wholesalers, and Big Pharma commercial operations across Brazil. Open to remote roles with international startups and global enterprises (US Eastern &amp; Europe time-zone overlap).",
       evidence: [
-        "<strong>Enterprise SAP Integrations:</strong> R$ 40M+/day integrated automatically into SAP across 3 major pharma industries (Sanofi, Medley, Opella) and 50+ wholesalers.",
+        "<strong>Enterprise SAP Integrations:</strong> R$ 40M+/day integrated automatically into SAP across 3 major pharmaceutical companies and 50+ wholesalers.",
         "<strong>AI Sales Copilot:</strong> Used daily by 100+ Big Pharma sales reps, covering context engineering, agent capabilities, and LLM evals."
       ],
       ctaCvEn: "Read CV (EN) ↗",
@@ -75,7 +75,7 @@ const CONTENT = {
         wholesalers: "50+ WHOLESALERS",
         wholesalersSub: "Fulfillment & stock",
         pharma: "BIG PHARMA",
-        pharmaSub: "Sanofi · Medley · Opella",
+        pharmaSub: "3 major pharmaceutical companies",
         coreTitle: "TRANSFER ORDER",
         coreSub: "Order Journey UX · All Users",
         sapLabel: "01 · R$ 40M+/DAY SAP REIMBURSEMENT FEED",
@@ -96,11 +96,11 @@ const CONTENT = {
         num: "01",
         tag: "ENTERPRISE ERP · SAP",
         title: "Daily Automated SAP Integrations (R$ 40M+/day)",
-        scope: "Sanofi · Medley · Opella · 50+ Wholesalers",
+        scope: "3 major pharmaceutical companies · 50+ Wholesalers",
         contextLabel: "Context",
         context: "Wholesaler reimbursement values across the pharmaceutical supply chain require timely, accurate ERP delivery to manufacturers.",
         deliveredLabel: "What I Delivered",
-        delivered: "Led product specification and delivery of <strong>daily automated SAP integrations</strong> processing <strong>R$ 40M+ per day</strong> across <strong>3 major pharma industries</strong> (Sanofi, Medley, Opella) and <strong>50+ wholesalers</strong>."
+        delivered: "Led product specification and delivery of <strong>daily automated SAP integrations</strong> processing <strong>R$ 40M+ per day</strong> across <strong>3 major pharmaceutical companies</strong> and <strong>50+ wholesalers</strong>."
       },
       {
         layer: "ai",
@@ -160,7 +160,7 @@ const CONTENT = {
             title: "Product Manager / Product Owner · Transfer Order Platform",
             desc: "Owned product strategy, discovery, roadmap prioritization, and delivery for Transfer Order, a B2B pharma trade-ordering platform connecting pharmacies, wholesalers, and manufacturers.",
             bullets: [
-              "<strong>Enterprise SAP Integrations:</strong> Integrated R$ 40M+/day in automated SAP reimbursement feeds across 3 major industries (Sanofi, Medley, Opella) and 50+ wholesalers.",
+              "<strong>Enterprise SAP Integrations:</strong> Integrated R$ 40M+/day in automated SAP reimbursement feeds across 3 major pharmaceutical companies and 50+ wholesalers.",
               "<strong>AI Sales Copilot:</strong> Implemented an AI Copilot used daily by 100+ Big Pharma sales reps covering context engineering, agent capabilities, and evals.",
               "<strong>Platform Modernization:</strong> Rolled out platform-wide modernization for all users focused on the order journey, plus sunsetting of unused legacy features.",
               "<strong>Brazil 2027 Tax Reform:</strong> Delivered the system adaptations making Transfer Order ready for Brazil's 2027 tax regulation changes."
@@ -265,7 +265,7 @@ const CONTENT = {
 
   pt: {
     metaTitle: "Gabriel Braga — Product Manager | Health Tech & IA Aplicada",
-    metaDesc: "Gabriel Braga — Product Manager com 11 anos na Funcional Health Tech, 8 anos à frente do Transfer Order (B2B farma), integrações SAP (Sanofi, Medley, Opella), Reforma Tributária 2027 e Copiloto de IA.",
+    metaDesc: "Gabriel Braga — Product Manager com 11 anos na Funcional Health Tech, 8 anos à frente do Transfer Order (B2B farma), integrações SAP com 3 grandes indústrias farmacêuticas, Reforma Tributária 2027 e Copiloto de IA.",
     a11y: {
       skipLink: "Ir para o conteúdo principal",
       brandLabel: "Página inicial — Gabriel Braga",
@@ -290,7 +290,7 @@ const CONTENT = {
       statement: "Product Manager com <em>onze anos em health tech</em>. Oito anos liderando a plataforma B2B Transfer Order, integrações SAP e um Copiloto de IA para equipes comerciais.",
       lead: "Na <strong>Funcional Health Tech</strong>, liderei a plataforma B2B Transfer Order (pedido eletrônico), conectando farmácias, distribuidores e operações comerciais de Big Pharma. Aberto a oportunidades remotas em empresas internacionais (EUA, Europa e LATAM) ou no Brasil.",
       evidence: [
-        "<strong>Integrações SAP ERP:</strong> Mais de R$ 40M/dia integrados automaticamente ao SAP entre 3 grandes indústrias (Sanofi, Medley, Opella) e +50 distribuidores.",
+        "<strong>Integrações SAP ERP:</strong> Mais de R$ 40M/dia integrados automaticamente ao SAP entre 3 grandes indústrias farmacêuticas e +50 distribuidores.",
         "<strong>Copiloto de IA (AI Copilot):</strong> Usado diariamente por +100 representantes de Big Pharma, cobrindo engenharia de contexto, capacidades e evals."
       ],
       ctaCvPt: "Ler Currículo (PT) ↗",
@@ -339,7 +339,7 @@ const CONTENT = {
         wholesalers: "+50 DISTRIBUIDORES",
         wholesalersSub: "Faturamento & estoque",
         pharma: "BIG PHARMA",
-        pharmaSub: "Sanofi · Medley · Opella",
+        pharmaSub: "3 grandes indústrias farmacêuticas",
         coreTitle: "TRANSFER ORDER",
         coreSub: "Jornada de Pedidos · Todos Usuários",
         sapLabel: "01 · +R$ 40M/DIA INTEGRADOS AO SAP",
@@ -360,11 +360,11 @@ const CONTENT = {
         num: "01",
         tag: "ERP ENTERPRISE · SAP",
         title: "Integrações diárias com o SAP (+R$ 40M/dia)",
-        scope: "Sanofi · Medley · Opella · +50 Distribuidores",
+        scope: "3 grandes indústrias farmacêuticas · +50 Distribuidores",
         contextLabel: "Contexto",
         context: "Os valores de ressarcimento devidos aos distribuidores na cadeia farmacêutica exigem entrega diária, precisa e integrada aos ERPs das indústrias.",
         deliveredLabel: "O que entreguei",
-        delivered: "Liderei a especificação e entrega de <strong>integrações diárias automatizadas com o SAP</strong> movimentando <strong>mais de R$ 40 milhões/dia</strong> entre <strong>3 grandes indústrias</strong> (Sanofi, Medley e Opella) e <strong>mais de 50 distribuidores</strong>."
+        delivered: "Liderei a especificação e entrega de <strong>integrações diárias automatizadas com o SAP</strong> movimentando <strong>mais de R$ 40 milhões/dia</strong> entre <strong>3 grandes indústrias farmacêuticas</strong> e <strong>mais de 50 distribuidores</strong>."
       },
       {
         layer: "ai",
@@ -424,7 +424,7 @@ const CONTENT = {
             title: "Product Manager / Product Owner · Plataforma Transfer Order",
             desc: "Responsável pela visão, discovery, priorização de roadmap e entrega do Transfer Order, plataforma B2B de trade farma conectando farmácias, distribuidores e indústria farmacêutica.",
             bullets: [
-              "<strong>Integrações SAP (+R$ 40M/dia):</strong> Integrações diárias automatizadas com o SAP movimentando +R$ 40 milhões/dia entre 3 indústrias (Sanofi, Medley, Opella) e +50 distribuidores.",
+              "<strong>Integrações SAP (+R$ 40M/dia):</strong> Integrações diárias automatizadas com o SAP movimentando +R$ 40 milhões/dia entre 3 grandes indústrias farmacêuticas e +50 distribuidores.",
               "<strong>Copiloto de IA (+100 usuários/dia):</strong> Copiloto de IA utilizado diariamente por +100 representantes de Big Pharma cobrindo engenharia de contexto, capacidades e evals.",
               "<strong>Modernização de plataforma:</strong> Modernização para todos os usuários focada na jornada de pedidos e sunsetting de funcionalidades sem uso.",
               "<strong>Reforma Tributária 2027:</strong> Entrega do sistema pronto para as mudanças na regulamentação tributária brasileira de 2027."
@@ -557,8 +557,8 @@ function buildEcosystemSvg(s) {
 
       <!-- Big Pharma -->
       <rect x="744" y="96" width="188" height="84" fill="#ffffff" stroke="#111111" stroke-width="1.4" />
-      <text x="838" y="132" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="500" fill="#111111" letter-spacing="1">${s.pharma}</text>
-      <text x="838" y="155" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="12.5" fill="#1b4dff" font-weight="500">${s.pharmaSub}</text>
+      <text x="838" y="121" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="500" fill="#111111" letter-spacing="1">${s.pharma}</text>
+      <text x="838" y="143" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="12.5" fill="#1b4dff" font-weight="500">${s.pharmaSub.slice(0, s.pharmaSub.lastIndexOf(" "))} <tspan x="838" dy="16">${s.pharmaSub.split(" ").pop()}</tspan></text>
 
       <!-- Core trade links -->
       <path d="M 216 138 L 366 138" stroke="#111111" stroke-width="1.2" marker-end="url(#arrow-ink)" />
@@ -737,12 +737,12 @@ function render(lang) {
     ctaPrimary.textContent = t.hero.ctaCvPt;
     ctaPrimary.href = "cv-pt.html";
     ctaPdf.textContent = t.hero.ctaPdfPt;
-    ctaPdf.href = "cv/Gabriel_Braga_CV_PT.pdf";
+    ctaPdf.href = "cv/Gabriel_Braga_CV_PT.pdf?v=2";
   } else {
     ctaPrimary.textContent = t.hero.ctaCvEn;
     ctaPrimary.href = "cv-en.html";
     ctaPdf.textContent = t.hero.ctaPdfEn;
-    ctaPdf.href = "cv/Gabriel_Braga_CV_EN.pdf";
+    ctaPdf.href = "cv/Gabriel_Braga_CV_EN.pdf?v=2";
   }
   document.getElementById("cta-linkedin").textContent = t.hero.ctaLinkedin;
 

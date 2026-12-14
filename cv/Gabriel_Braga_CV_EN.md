@@ -9,7 +9,7 @@ Remote Worldwide (UTC-3 · US/EU overlap) · Rio de Janeiro, Brazil
 
 ## SUMMARY
 
-Product Manager shipping where enterprise systems, regulation, and AI meet — **11 years at Funcional Health Tech**, including **8 years owning Transfer Order**, a B2B pharma platform linking pharmacies, wholesalers, and Big Pharma. Delivered **R$ 40M+/day SAP integrations** (3 industries, 50+ wholesalers), an **AI Sales Copilot used daily by 100+ reps**, platform-wide order-journey modernization, and Brazil 2027 Tax Reform readiness.
+Product Manager shipping where enterprise systems, regulation, and AI meet — **11 years at Funcional Health Tech**, including **8 years owning Transfer Order**, a B2B pharma platform linking pharmacies, wholesalers, and Big Pharma. Delivered **R$ 40M+/day SAP integrations** (3 major pharmaceutical companies, 50+ wholesalers), an **AI Sales Copilot used daily by 100+ reps**, platform-wide order-journey modernization, and Brazil 2027 Tax Reform readiness.
 
 ---
 
@@ -18,7 +18,7 @@ Product Manager shipping where enterprise systems, regulation, and AI meet — *
 ### Funcional Health Tech — Rio de Janeiro, Brazil *(2015 – Nov 2026 · 11 years)*
 
 #### Product Manager / Product Owner — Transfer Order Platform *(2018 – Nov 2026)*
-- **SAP ERP Integrations (R$ 40M+/day):** Delivered daily automated feeds integrating **R$ 40M+ per day** in wholesaler reimbursements directly into the SAP of **3 major pharma industries** (Sanofi, Medley, Opella) across **50+ wholesalers**.
+- **SAP ERP Integrations (R$ 40M+/day):** Delivered daily automated feeds integrating **R$ 40M+ per day** in wholesaler reimbursements directly into the SAP of **3 major pharmaceutical companies** across **50+ wholesalers**.
 - **AI Sales Copilot (100+ Daily Users):** Implemented an AI Copilot used daily by **100+ Big Pharma sales representatives**, owning context engineering, agent capabilities, and LLM evals.
 - **Platform Modernization:** Rolled out a platform-wide modernization for **all users**, focusing on redesigning and simplifying the core **order journey** and sunsetting unused legacy features.
 - **Brazil 2027 Tax Reform:** Delivered the features and business-rule adaptations to make the platform ready for Brazil's 2027 tax regulation changes.

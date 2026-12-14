@@ -9,7 +9,7 @@ Remoto Internacional (UTC-3 · EUA/Europa) · Rio de Janeiro, RJ
 
 ## RESUMO
 
-Product Manager atuando na interseção entre sistemas corporativos, regulação e IA — **11 anos na Funcional Health Tech**, incluindo **8 anos à frente do Transfer Order**, plataforma B2B que conecta farmácias, distribuidores e Big Pharma. Entreguei **integrações SAP de +R$ 40M/dia** (3 indústrias, +50 distribuidores), **Copiloto de IA usado diariamente por +100 representantes**, modernização da jornada de pedidos para todos os usuários e adequação à Reforma Tributária 2027.
+Product Manager atuando na interseção entre sistemas corporativos, regulação e IA — **11 anos na Funcional Health Tech**, incluindo **8 anos à frente do Transfer Order**, plataforma B2B que conecta farmácias, distribuidores e Big Pharma. Entreguei **integrações SAP de +R$ 40M/dia** (3 grandes indústrias farmacêuticas, +50 distribuidores), **Copiloto de IA usado diariamente por +100 representantes**, modernização da jornada de pedidos para todos os usuários e adequação à Reforma Tributária 2027.
 
 ---
 
@@ -18,7 +18,7 @@ Product Manager atuando na interseção entre sistemas corporativos, regulação
 ### Funcional Health Tech — Rio de Janeiro, RJ *(2015 – Nov 2026 · 11 anos)*
 
 #### Product Manager / Product Owner — Plataforma Transfer Order *(2018 – Nov 2026)*
-- **Integrações SAP ERP (+R$ 40M/dia):** Entreguei integrações diárias e automatizadas que enviam **mais de R$ 40 milhões/dia** em ressarcimentos direto ao SAP de **3 grandes indústrias** (Sanofi, Medley e Opella) entre **mais de 50 distribuidores**.
+- **Integrações SAP ERP (+R$ 40M/dia):** Entreguei integrações diárias e automatizadas que enviam **mais de R$ 40 milhões/dia** em ressarcimentos direto ao SAP de **3 grandes indústrias farmacêuticas** entre **mais de 50 distribuidores**.
 - **Copiloto de IA (+100 usuários diários):** Implantei o Copiloto de IA utilizado diariamente por **mais de 100 representantes comerciais** de Big Pharma, responsável por engenharia de contexto, capacidades do agente e evals.
 - **Modernização de Plataforma:** Conduzi a modernização da plataforma para **todos os usuários**, com foco na simplificação da **jornada de pedidos** e descontinuação (sunsetting) de funcionalidades sem uso.
 - **Reforma Tributária (Etapa 2027):** Entreguei o sistema pronto para as mudanças na regulamentação tributária brasileira previstas para 2027.
